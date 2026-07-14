@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mi Primer Taller de Git</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
@@ -15,6 +16,17 @@
         <li>Paso 2: Crear index.html ✔️</li>
         <li>Paso 3: Hacer primer commit 🚀</li>
     </ul>
+
+    <button id="miBoton" class="interactive-btn" type="button">Haz clic aquí</button>
+
+    <script>
+        const boton = document.getElementById('miBoton');
+
+        boton.addEventListener('click', () => {
+            const activo = boton.classList.toggle('is-active');
+            boton.textContent = activo ? '¡Presionado!' : 'Haz clic aquí';
+        });
+    </script>
 
 </body>
 </html>

@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 2rem;
+    line-height: 1.6;
+}
+
+.interactive-btn {
+    background: linear-gradient(135deg, #4f46e5, #8b5cf6);
+    color: white;
+    border: none;
+    padding: 0.8rem 1.4rem;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 1rem;
+    box-shadow: 0 6px 15px rgba(79, 70, 229, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.interactive-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(79, 70, 229, 0.35);
+}
+
+.interactive-btn:active,
+.interactive-btn.is-active {
+    transform: scale(0.97);
+    box-shadow: inset 0 3px 6px rgba(0, 0, 0, 0.25);
+    background: linear-gradient(135deg, #2563eb, #06b6d4);
+}
